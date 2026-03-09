@@ -1,4 +1,4 @@
-# Windows-Mac-OpenClaw-
+# Windows/Mac OpenClaw一键安装包
 Windows/Mac OpenClaw一键安装包
 给新手使用的安装包，完全的图形界面，无需任何命令，快速在Windows/Mac系统上部署OpenClaw。不限于安装，根据您的需求，为您配置skill
 
